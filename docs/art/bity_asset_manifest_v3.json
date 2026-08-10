@@ -1,0 +1,20 @@
+{
+  "projectRoot": "/Users/ruslanvolkhov/develop/own/project B.I.T.Y./",
+  "copyIntoProjectRoot": true,
+  "assets": [
+    "assets/characters/bity/reference/bity_master_reference_v2.png",
+    "assets/characters/bity/reference/bity_character_reference_sheet_v2.png",
+    "assets/characters/bity/reference/bity_turnaround_v2.png",
+    "assets/characters/bity/reference/bity_expressions_v2.png",
+    "assets/characters/bity/reference/bity_face_states_v2.png",
+    "assets/characters/bity/reference/bity_startup_damage_sheet.png",
+    "assets/characters/bity/reference/bity_module_attachment_map_v2.png",
+    "assets/characters/bity/reference/bity_palette_v2.png",
+    "assets/characters/bity/reference/bity_scale_sheet_v2.png",
+    "assets/characters/bity/exports/bity_preview.webp"
+  ],
+  "pending": [
+    "assets/characters/bity/source/bity_animation_source.svg",
+    "assets/characters/bity/rive/bity.riv"
+  ]
+}

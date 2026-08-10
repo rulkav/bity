@@ -1,0 +1,41 @@
+{
+  "characterId": "bity",
+  "runtimeAsset": "assets/characters/bity/rive/bity.riv",
+  "status": "pending_real_rive_rig",
+  "controllerAbstraction": "CharacterAnimationController",
+  "semanticStates": [
+    "idle",
+    "curious",
+    "thinking",
+    "scanning",
+    "confused",
+    "success",
+    "excited",
+    "warning",
+    "damaged",
+    "wakeUp",
+    "connectionEstablished",
+    "moduleInstall",
+    "moduleActivated"
+  ],
+  "continuousInputs": {
+    "lookX": {
+      "type": "number",
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+    },
+    "lookY": {
+      "type": "number",
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+    },
+    "damageLevel": {
+      "type": "number",
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+    }
+  }
+}
